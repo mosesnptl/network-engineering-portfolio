@@ -37,3 +37,6 @@ Connectivity testing will be documented using ping results between PCs and their
 
 ## Conclusion
 This project provides practical experience in IPv4 addressing, VLSM subnetting, network design, and basic network configuration.
+
+## Network Topology
+![Network Topology](topology.png)
